@@ -14,13 +14,14 @@ PrivateGate, büyük dil modellerine (LLM) metin göndermeden önce kişisel ve 
 * **Veri Minimizasyonu Odaklı Denetim Kaydı (`db.py`):** SQLite tablosu ham metin, maskeli metin veya gerçek değer kabul etmez; yalnızca zaman damgası, kategori, maskelenen adet, risk seviyesi, tespit edilen tür adları ve özel nitelikli veri bayrağını kaydeder.
 * **LLM İstemci Katmanı (`llm_client.py`):** Dış modele yalnızca maskelenmiş metni iletir; Demo (Mock), OpenAI ve Gemini modlarını destekler. Yanıtta takma kodların bozulmadan korunup korunmadığını kontrol eder.
 * **Web Arayüzü (`app.py`):** Streamlit tabanlı *Canlı Demo* ve *Denetim Paneli (SQL)* sekmeleri ile uçtan uca akışı ve istatistikleri sunar.
-'''
+
 ## Ekran Görüntüleri
 
 ![PrivateGate Arayüzü - Girdi ve Yerel Analiz](demo1.png)
 ![Girdi Ayarları ve Maskelenmiş Çıktı](demo2.png)
 ![LLM Maskeli Yanıt ve Yerelde Geri Birleştirilmiş Son Cevap](demo3.png)
 ![Denetim ve KVKK Uyum Özeti (SQLite)](demosql.png)
+
 ## Kurulum ve Test
 
 ```bash
@@ -41,4 +42,9 @@ PrivateGate/
 ├── requirements.txt   # Bağımlılık listesi
 ├── .env.example       # API anahtarı şablonu
 ├── .gitignore         # Gizli ve yerel dosya dışlamaları
+├── demo1.png          # Girdi ve yerel analiz ekran görüntüsü
+├── demo2.png          # Girdi ayarları ve maskelenmiş çıktı
+├── demo3.png          # Maskeli ve geri birleştirilmiş yanıt karşılaştırması
+├── demosql.png        # Denetim ve KVKK uyum özeti (SQLite)
 └── README.md
+```
