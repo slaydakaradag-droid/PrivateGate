@@ -1,0 +1,17 @@
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+
+# Yerel SQLite denetim veritabanı
+privategate_audit.db
+*.db
+
+# Python sanal ortamı ve önbellekler
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS ve VS Code yerel dosyaları
+.DS_Store
+.vscode/
