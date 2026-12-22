@@ -28,6 +28,13 @@ pip install -r requirements.txt
 pytest
 streamlit run app.py
 ```
+## Kurulum ve Test
+
+```bash
+pip install -r requirements.txt
+pytest
+streamlit run app.py
+```
 ## Proje Yapısı
 
 ```text
